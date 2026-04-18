@@ -1,0 +1,21 @@
+[
+  {
+    "id": "6fc36751-3ac8-4578-8f6e-893fd34e7d9d",
+    "date": "2026-04-17",
+    "moodLevel": 5,
+    "note": "Very productive day",
+    "habitIdList": [],
+    "createdAt": "2026-04-17T11:15:47.365Z"
+  },
+  {
+    "id": "6f87d564-f16d-4997-90a5-c940b0719c71",
+    "date": "2026-04-17",
+    "moodLevel": 5,
+    "note": "Very productive day",
+    "habitList": [
+      "c16ffab9-b44b-4cd1-9bd0-655081f9e257",
+      "d00932a6-f5a8-4c42-9ef1-af002559e77c"
+    ],
+    "createdAt": "2026-04-17T11:24:16.026Z"
+  }
+]

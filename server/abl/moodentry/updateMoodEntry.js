@@ -6,7 +6,7 @@ const habitFilePath = path.join(__dirname, "../../dao/storage/habitList/habit-li
 
 module.exports = async function updateMoodEntry(id, dtoIn) {
 
-  // ✅ VALIDÁCIA ID
+  //  VALIDÁCIA ID
   if (!id || typeof id !== "string") {
     throw new Error("Mood entry id is required and must be a string.");
   }
@@ -18,7 +18,7 @@ module.exports = async function updateMoodEntry(id, dtoIn) {
     throw new Error("Input data is required.");
   }
 
-  // ✅ VALIDÁCIA POLÍ (len ak prídu)
+  // VALIDÁCIA POLÍ (len ak prídu)
 
   if (dtoIn.date !== undefined) {
     if (typeof dtoIn.date !== "string" || !dtoIn.date.trim()) {

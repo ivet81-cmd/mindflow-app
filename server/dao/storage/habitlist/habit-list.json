@@ -1,16 +1,24 @@
 [
   {
-    "id": "c16ffab9-b44b-4cd1-9bd0-655081f9e257",
-    "name": "Reading",
-    "description": "Read 20 pages",
+    "id": "16fd8580-91a6-4b4b-9f3d-8e03313bd003",
+    "name": "Workout",
+    "description": "Gym training",
     "state": "active",
-    "createdAt": "2026-04-17T11:14:11.636Z"
+    "createdAt": "2026-04-26T09:16:00.768Z"
   },
   {
-    "id": "d00932a6-f5a8-4c42-9ef1-af002559e77c",
-    "name": "Workout",
-    "description": "45 min exercise",
+    "id": "9893d178-556c-46e7-892f-f5bf2aef5ec5",
+    "name": "Meditation",
+    "description": "10 minutes daily",
     "state": "active",
-    "createdAt": "2026-04-17T11:14:33.940Z"
+    "createdAt": "2026-04-26T09:17:00.773Z"
+  },
+  {
+    "id": "a9c6fb66-5c5c-4fcc-bcec-6a3d24a2b249",
+    "name": "Reading",
+    "description": "Read 20 pages",
+    "state": "deactivated",
+    "createdAt": "2026-04-26T09:17:09.457Z",
+    "updatedAt": "2026-04-26T09:42:03.352Z"
   }
 ]

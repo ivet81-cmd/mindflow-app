@@ -5,7 +5,7 @@ const filePath = path.join(__dirname, "../../dao/storage/habitList/habit-list.js
 
 module.exports = async function deleteHabit(id) {
 
-  // ✅ VALIDÁCIA
+  //  VALIDÁCIA
 
   // id musí existovať a byť string
   if (!id || typeof id !== "string") {

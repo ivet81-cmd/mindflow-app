@@ -1,26 +1,22 @@
 const fs = require("fs").promises;
 const path = require("path");
 
-const filePath = path.join(__dirname, "../../dao/storage/habitList/habit-list.json");
+const filePath = path.join(
+  __dirname,
+  "../../dao/storage/habitList/habit-list.json"
+);
 
-module.exports = async function listHabit() {
+module.exports = async function listHabit(dtoIn = {}) {
   const fileData = await fs.readFile(filePath, "utf8");
+  const habitList = JSON.parse(fileData);
 
-  // ✅ ochrana proti prázdnemu alebo rozbitému JSON
-  if (!fileData || !fileData.trim()) {
-    return [];
+  const { state } = dtoIn;
+
+  if (state) {
+    return habitList.filter(
+      (habit) => habit.state.toLowerCase() === state.toLowerCase()
+    );
   }
 
-  try {
-    const habitList = JSON.parse(fileData);
-
-    // extra kontrola, že je to pole
-    if (!Array.isArray(habitList)) {
-      throw new Error("Data format is invalid.");
-    }
-
-    return habitList;
-  } catch (e) {
-    throw new Error("Failed to parse habit list.");
-  }
+  return habitList;
 };

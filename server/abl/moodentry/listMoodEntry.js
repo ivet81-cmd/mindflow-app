@@ -6,7 +6,7 @@ const filePath = path.join(__dirname, "../../dao/storage/moodEntryList/moodentry
 module.exports = async function listMoodEntry() {
   const fileData = await fs.readFile(filePath, "utf8");
 
-  // ✅ ochrana proti prázdnemu súboru
+  //  ochrana proti prázdnemu súboru
   if (!fileData || !fileData.trim()) {
     return [];
   }

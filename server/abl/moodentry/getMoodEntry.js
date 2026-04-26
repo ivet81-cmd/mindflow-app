@@ -5,7 +5,7 @@ const filePath = path.join(__dirname, "../../dao/storage/moodEntryList/moodentry
 
 module.exports = async function getMoodEntry(id) {
 
-  // ✅ VALIDÁCIA ID
+  // VALIDÁCIA ID
   if (!id || typeof id !== "string") {
     throw new Error("Mood entry id is required and must be a string.");
   }

@@ -6,7 +6,7 @@ const getMoodEntry = require("../abl/moodentry/getMoodEntry");
 const listMoodEntry = require("../abl/moodentry/listMoodEntry");
 const updateMoodEntry = require("../abl/moodentry/updateMoodEntry");
 const deleteMoodEntry = require("../abl/moodentry/deleteMoodEntry");
-
+const assignHabits = require("../abl/moodentry/assignHabits");
 router.post("/create", async (req, res) => {
   try {
     const result = await createMoodEntry(req.body);
@@ -40,6 +40,15 @@ router.put("/update/:id", async (req, res) => {
     res.json(result);
   } catch (e) {
     res.status(400).json({ error: e.message });
+  }
+});
+
+router.post("/assignHabits", async (req, res) => {
+  try {
+    const result = await assignHabits(req.body);
+    res.json(result);
+  } catch (error) {
+    res.status(400).json({ error: error.message });
   }
 });
 

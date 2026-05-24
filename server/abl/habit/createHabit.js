@@ -8,7 +8,7 @@ const filePath = path.join(
 );
 
 module.exports = async function createHabit(dtoIn) {
-  const { name, description, state } = dtoIn;
+  const { name, description, state, icon } = dtoIn;
 
   // VALIDATION
 
@@ -65,6 +65,7 @@ module.exports = async function createHabit(dtoIn) {
     name: trimmedName,
     description: description ? description.trim() : "daily",
     state: finalState,
+    icon: icon || "target",
     createdAt: new Date().toISOString()
   };
 

@@ -5,9 +5,345 @@
     "moodLevel": 4,
     "note": "Good productive day",
     "habitList": [
-      "16fd8580-91a6-4b4b-9f3d-8e03313bd003"
+      "16fd8580-91a6-4b4b-9f3d-8e03313bd003",
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5",
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6",
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47"
     ],
     "createdAt": "2026-04-26T09:45:53.279Z",
-    "updatedAt": "2026-04-26T09:55:56.821Z"
+    "updatedAt": "2026-05-24T10:20:15.443Z"
+  },
+  {
+    "id": "dfc1ff3d-3821-46d9-b928-d328449e64e0",
+    "date": "2026-05-01",
+    "moodLevel": 5,
+    "note": "great day",
+    "habitList": [
+      "d9fcecda-c125-4706-b6ae-32427e9d841b"
+    ],
+    "createdAt": "2026-05-22T10:28:34.068Z",
+    "updatedAt": "2026-05-22T10:32:24.050Z"
+  },
+  {
+    "id": "dab8848e-1091-4acc-b97e-690024d34688",
+    "date": "2026-05-02",
+    "moodLevel": 3,
+    "note": "Good",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5"
+    ],
+    "createdAt": "2026-05-22T10:29:27.383Z",
+    "updatedAt": "2026-05-22T10:34:15.451Z"
+  },
+  {
+    "id": "b2a843c3-2c5b-4156-89b7-852b9dbc8d6b",
+    "date": "2026-05-03",
+    "moodLevel": 1,
+    "note": "Monday energy",
+    "habitList": [
+      "85ae4ad3-9369-4da0-b65e-aa016a67100c",
+      "1090724e-7bb4-4db7-aeb0-e389663c822e",
+      "aa22bd3c-e563-457c-aa0c-44a24360b522",
+      "d9fcecda-c125-4706-b6ae-32427e9d841b"
+    ],
+    "createdAt": "2026-05-22T10:29:46.470Z",
+    "updatedAt": "2026-05-23T10:02:42.158Z"
+  },
+  {
+    "id": "e8f45a88-5ff5-4abc-905a-44c4563a6f77",
+    "date": "2026-05-04",
+    "moodLevel": 4,
+    "note": "amazing day",
+    "habitList": [
+      "16fd8580-91a6-4b4b-9f3d-8e03313bd003",
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6"
+    ],
+    "createdAt": "2026-05-22T10:30:15.270Z",
+    "updatedAt": "2026-05-22T10:33:02.764Z"
+  },
+  {
+    "id": "0717caaf-b23a-47b5-89fb-9b08a9d82ab6",
+    "date": "2026-05-05",
+    "moodLevel": 5,
+    "note": "",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5",
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47"
+    ],
+    "createdAt": "2026-05-22T10:30:35.030Z",
+    "updatedAt": "2026-05-22T10:34:03.041Z"
+  },
+  {
+    "id": "e4d58483-513a-4fdd-a1f7-a871e6d93c21",
+    "date": "2026-05-06",
+    "moodLevel": 5,
+    "note": "",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5",
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6"
+    ],
+    "createdAt": "2026-05-22T10:31:00.856Z",
+    "updatedAt": "2026-05-22T10:34:10.614Z"
+  },
+  {
+    "id": "1a72d6da-0bc0-4a94-b315-c364f5c592aa",
+    "date": "2026-05-08",
+    "moodLevel": 4,
+    "note": "good",
+    "habitList": [],
+    "createdAt": "2026-05-22T14:52:03.144Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111111",
+    "date": "2026-05-07",
+    "moodLevel": 3,
+    "note": "Normal day",
+    "habitList": [
+      "d9fcecda-c125-4706-b6ae-32427e9d841b",
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5"
+    ],
+    "createdAt": "2026-05-22T10:31:30.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111112",
+    "date": "2026-05-09",
+    "moodLevel": 2,
+    "note": "Tired day",
+    "habitList": [
+      "85ae4ad3-9369-4da0-b65e-aa016a67100c"
+    ],
+    "createdAt": "2026-05-22T10:32:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111113",
+    "date": "2026-05-10",
+    "moodLevel": 4,
+    "note": "Relaxed weekend",
+    "habitList": [
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6",
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47"
+    ],
+    "createdAt": "2026-05-22T10:33:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111114",
+    "date": "2026-05-11",
+    "moodLevel": 3,
+    "note": "Busy Monday",
+    "habitList": [
+      "16fd8580-91a6-4b4b-9f3d-8e03313bd003"
+    ],
+    "createdAt": "2026-05-22T10:34:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111115",
+    "date": "2026-05-12",
+    "moodLevel": 4,
+    "note": "Productive day",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5",
+      "aa22bd3c-e563-457c-aa0c-44a24360b522"
+    ],
+    "createdAt": "2026-05-22T10:35:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111116",
+    "date": "2026-05-13",
+    "moodLevel": 5,
+    "note": "Great energy",
+    "habitList": [
+      "d9fcecda-c125-4706-b6ae-32427e9d841b",
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6"
+    ],
+    "createdAt": "2026-05-22T10:36:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111117",
+    "date": "2026-05-14",
+    "moodLevel": 4,
+    "note": "Good focus",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5"
+    ],
+    "createdAt": "2026-05-22T10:37:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111118",
+    "date": "2026-05-15",
+    "moodLevel": 2,
+    "note": "Low energy",
+    "habitList": [
+      "85ae4ad3-9369-4da0-b65e-aa016a67100c"
+    ],
+    "createdAt": "2026-05-22T10:38:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111119",
+    "date": "2026-05-16",
+    "moodLevel": 4,
+    "note": "Nice day outside",
+    "habitList": [
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47",
+      "1090724e-7bb4-4db7-aeb0-e389663c822e"
+    ],
+    "createdAt": "2026-05-22T10:39:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111120",
+    "date": "2026-05-17",
+    "moodLevel": 5,
+    "note": "Very calm day",
+    "habitList": [
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6",
+      "aa22bd3c-e563-457c-aa0c-44a24360b522"
+    ],
+    "createdAt": "2026-05-22T10:40:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111121",
+    "date": "2026-05-18",
+    "moodLevel": 3,
+    "note": "Average day",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5"
+    ],
+    "createdAt": "2026-05-22T10:41:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111122",
+    "date": "2026-05-19",
+    "moodLevel": 4,
+    "note": "Good motivation",
+    "habitList": [
+      "16fd8580-91a6-4b4b-9f3d-8e03313bd003",
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47"
+    ],
+    "createdAt": "2026-05-22T10:42:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111123",
+    "date": "2026-05-20",
+    "moodLevel": 5,
+    "note": "Very productive day",
+    "habitList": [
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6",
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5"
+    ],
+    "createdAt": "2026-05-22T10:43:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111124",
+    "date": "2026-05-21",
+    "moodLevel": 4,
+    "note": "Nice weather",
+    "habitList": [
+      "1090724e-7bb4-4db7-aeb0-e389663c822e"
+    ],
+    "createdAt": "2026-05-22T10:44:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111125",
+    "date": "2026-05-22",
+    "moodLevel": 2,
+    "note": "Stressful day",
+    "habitList": [
+      "85ae4ad3-9369-4da0-b65e-aa016a67100c"
+    ],
+    "createdAt": "2026-05-22T10:45:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111126",
+    "date": "2026-05-23",
+    "moodLevel": 5,
+    "note": "Relaxed and happy",
+    "habitList": [
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47",
+      "aa22bd3c-e563-457c-aa0c-44a24360b522"
+    ],
+    "createdAt": "2026-05-22T10:46:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111127",
+    "date": "2026-05-24",
+    "moodLevel": 4,
+    "note": "Good weekend",
+    "habitList": [
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6"
+    ],
+    "createdAt": "2026-05-22T10:47:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111128",
+    "date": "2026-05-25",
+    "moodLevel": 3,
+    "note": "Long work day",
+    "habitList": [
+      "d9fcecda-c125-4706-b6ae-32427e9d841b"
+    ],
+    "createdAt": "2026-05-22T10:48:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111129",
+    "date": "2026-05-26",
+    "moodLevel": 5,
+    "note": "Amazing progress",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5",
+      "16fd8580-91a6-4b4b-9f3d-8e03313bd003"
+    ],
+    "createdAt": "2026-05-22T10:49:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111130",
+    "date": "2026-05-27",
+    "moodLevel": 4,
+    "note": "Balanced day",
+    "habitList": [
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47"
+    ],
+    "createdAt": "2026-05-22T10:50:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111131",
+    "date": "2026-05-28",
+    "moodLevel": 2,
+    "note": "Very tired",
+    "habitList": [
+      "85ae4ad3-9369-4da0-b65e-aa016a67100c"
+    ],
+    "createdAt": "2026-05-22T10:51:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111132",
+    "date": "2026-05-29",
+    "moodLevel": 5,
+    "note": "Wonderful day",
+    "habitList": [
+      "0a7e5a29-0991-4f68-a9df-ba23779a40a6",
+      "1090724e-7bb4-4db7-aeb0-e389663c822e"
+    ],
+    "createdAt": "2026-05-22T10:52:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111133",
+    "date": "2026-05-30",
+    "moodLevel": 4,
+    "note": "Good energy",
+    "habitList": [
+      "aa22bd3c-e563-457c-aa0c-44a24360b522"
+    ],
+    "createdAt": "2026-05-22T10:53:00.000Z"
+  },
+  {
+    "id": "a1111111-1111-4111-8111-111111111134",
+    "date": "2026-05-31",
+    "moodLevel": 5,
+    "note": "Perfect end of month",
+    "habitList": [
+      "9893d178-556c-46e7-892f-f5bf2aef5ec5",
+      "16fd8580-91a6-4b4b-9f3d-8e03313bd003",
+      "398640d3-0d78-43f4-8600-a0e07f7fcf47"
+    ],
+    "createdAt": "2026-05-22T10:54:00.000Z"
   }
 ]

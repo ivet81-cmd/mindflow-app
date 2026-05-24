@@ -7,7 +7,7 @@ const filePath = path.join(
 );
 
 module.exports = async function updateHabit(dtoIn) {
-  const { id, name, description, state } = dtoIn;
+  const { id, name, description, state, icon, } = dtoIn;
 
   if (!id || typeof id !== "string" || !id.trim()) {
     throw new Error("Habit id is required and must be a string.");
@@ -68,7 +68,9 @@ module.exports = async function updateHabit(dtoIn) {
   if (state !== undefined) {
     habitList[index].state = state.trim().toLowerCase();
   }
-
+  if (icon !== undefined) {
+  habitList[index].icon = icon;
+  }
   habitList[index].updatedAt = new Date().toISOString();
 
   await fs.writeFile(filePath, JSON.stringify(habitList, null, 2));

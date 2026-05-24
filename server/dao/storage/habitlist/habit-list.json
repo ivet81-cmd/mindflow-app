@@ -4,14 +4,18 @@
     "name": "Workout",
     "description": "Gym training",
     "state": "active",
-    "createdAt": "2026-04-26T09:16:00.768Z"
+    "createdAt": "2026-04-26T09:16:00.768Z",
+    "updatedAt": "2026-05-24T10:19:13.957Z",
+    "icon": "dumbbell"
   },
   {
     "id": "9893d178-556c-46e7-892f-f5bf2aef5ec5",
     "name": "Meditation",
     "description": "10 minutes daily",
     "state": "active",
-    "createdAt": "2026-04-26T09:17:00.773Z"
+    "createdAt": "2026-04-26T09:17:00.773Z",
+    "icon": "sparkles",
+    "updatedAt": "2026-05-22T14:07:36.813Z"
   },
   {
     "id": "a9c6fb66-5c5c-4fcc-bcec-6a3d24a2b249",
@@ -19,6 +23,87 @@
     "description": "Read 20 pages",
     "state": "deactivated",
     "createdAt": "2026-04-26T09:17:09.457Z",
-    "updatedAt": "2026-04-26T09:42:03.352Z"
+    "updatedAt": "2026-05-24T09:39:30.747Z",
+    "icon": "book"
+  },
+  {
+    "id": "0a7e5a29-0991-4f68-a9df-ba23779a40a6",
+    "name": "Learning English",
+    "description": "daily",
+    "state": "active",
+    "createdAt": "2026-05-22T10:25:26.149Z",
+    "icon": "book",
+    "updatedAt": "2026-05-22T13:36:05.481Z"
+  },
+  {
+    "id": "398640d3-0d78-43f4-8600-a0e07f7fcf47",
+    "name": "Code learning",
+    "description": "30 min daily",
+    "state": "active",
+    "createdAt": "2026-05-22T10:26:36.173Z",
+    "icon": "book",
+    "updatedAt": "2026-05-22T13:36:11.603Z"
+  },
+  {
+    "id": "d9fcecda-c125-4706-b6ae-32427e9d841b",
+    "name": "Hiking",
+    "description": "monthly",
+    "state": "active",
+    "createdAt": "2026-05-22T10:28:57.466Z",
+    "icon": "leaf",
+    "updatedAt": "2026-05-22T14:07:31.297Z"
+  },
+  {
+    "id": "aa22bd3c-e563-457c-aa0c-44a24360b522",
+    "name": "Listening music",
+    "description": "daily",
+    "state": "active",
+    "createdAt": "2026-05-22T10:34:24.112Z",
+    "icon": "music",
+    "updatedAt": "2026-05-22T13:36:32.178Z"
+  },
+  {
+    "id": "1090724e-7bb4-4db7-aeb0-e389663c822e",
+    "name": "Listening podcast",
+    "description": "daily",
+    "state": "active",
+    "createdAt": "2026-05-22T10:34:29.807Z",
+    "icon": "music",
+    "updatedAt": "2026-05-22T13:36:35.642Z"
+  },
+  {
+    "id": "85ae4ad3-9369-4da0-b65e-aa016a67100c",
+    "name": "Drink water",
+    "description": "daily",
+    "state": "active",
+    "createdAt": "2026-05-22T12:34:40.802Z",
+    "icon": "sparkles",
+    "updatedAt": "2026-05-22T14:07:11.148Z"
+  },
+  {
+    "id": "064cdfd5-51a9-4a67-baa9-df9c4104cc02",
+    "name": "Healthy food",
+    "description": "daily",
+    "state": "active",
+    "createdAt": "2026-05-22T13:25:18.120Z",
+    "icon": "sparkles",
+    "updatedAt": "2026-05-22T14:07:24.320Z"
+  },
+  {
+    "id": "cc4833fb-64e9-417b-9312-166fbe40e5ff",
+    "name": "Walking",
+    "description": "daily",
+    "state": "active",
+    "icon": "leaf",
+    "createdAt": "2026-05-22T13:37:13.744Z",
+    "updatedAt": "2026-05-22T14:07:04.654Z"
+  },
+  {
+    "id": "fda3850c-a538-43c9-b8cb-b4ba8278eaf4",
+    "name": "8000 steps",
+    "description": "daily",
+    "state": "active",
+    "icon": "dumbbell",
+    "createdAt": "2026-05-22T13:37:26.116Z"
   }
 ]

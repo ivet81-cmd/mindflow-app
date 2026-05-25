@@ -14,18 +14,25 @@ function MoodEntriesPage() {
   const today = new Date().toISOString().split("T")[0];
 
   const [moodEntryList, setMoodEntryList] = useState([]);
+  const [habitList, setHabitList] = useState([]);
+
   const [date, setDate] = useState(today);
   const [moodLevel, setMoodLevel] = useState("");
   const [note, setNote] = useState("");
+  const [selectedHabits, setSelectedHabits] = useState([]);
+
   const [dateFilter, setDateFilter] = useState("");
   const [showCreatePopup, setShowCreatePopup] = useState(false);
+
   const [editingEntryId, setEditingEntryId] = useState(null);
   const [editDate, setEditDate] = useState("");
   const [editMoodLevel, setEditMoodLevel] = useState("");
   const [editNote, setEditNote] = useState("");
+  const [editSelectedHabits, setEditSelectedHabits] = useState([]);
 
   useEffect(() => {
     loadMoodEntries();
+    loadHabits();
   }, []);
 
   function renderMoodIcon(level, size = 28) {
@@ -49,16 +56,51 @@ function MoodEntriesPage() {
     setMoodEntryList(data);
   }
 
+  async function loadHabits() {
+    const response = await fetch("http://localhost:3000/habit/list");
+    const data = await response.json();
+    setHabitList(data);
+  }
+
+  const activeHabitList = habitList.filter(
+    (habit) => habit.state === "active"
+  );
+
+  function toggleHabit(habitId) {
+    if (selectedHabits.includes(habitId)) {
+      setSelectedHabits(selectedHabits.filter((id) => id !== habitId));
+    } else {
+      setSelectedHabits([...selectedHabits, habitId]);
+    }
+  }
+
+  function toggleEditHabit(habitId) {
+    if (editSelectedHabits.includes(habitId)) {
+      setEditSelectedHabits(
+        editSelectedHabits.filter((id) => id !== habitId)
+      );
+    } else {
+      setEditSelectedHabits([...editSelectedHabits, habitId]);
+    }
+  }
+
   async function createMoodEntry() {
     await fetch("http://localhost:3000/moodentry/create", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ date, moodLevel: Number(moodLevel), note }),
+      body: JSON.stringify({
+        date,
+        moodLevel: Number(moodLevel),
+        note,
+        habitList: selectedHabits,
+      }),
     });
 
     setDate(today);
     setMoodLevel("");
     setNote("");
+    setSelectedHabits([]);
+
     await loadMoodEntries();
   }
 
@@ -66,6 +108,7 @@ function MoodEntriesPage() {
     setDate(today);
     setMoodLevel("");
     setNote("");
+    setSelectedHabits([]);
     setShowCreatePopup(true);
   }
 
@@ -74,6 +117,7 @@ function MoodEntriesPage() {
     setDate(today);
     setMoodLevel("");
     setNote("");
+    setSelectedHabits([]);
   }
 
   function startEdit(entry) {
@@ -81,6 +125,7 @@ function MoodEntriesPage() {
     setEditDate(entry.date);
     setEditMoodLevel(entry.moodLevel);
     setEditNote(entry.note || "");
+    setEditSelectedHabits(entry.habitList || []);
   }
 
   function cancelEdit() {
@@ -88,17 +133,18 @@ function MoodEntriesPage() {
     setEditDate("");
     setEditMoodLevel("");
     setEditNote("");
+    setEditSelectedHabits([]);
   }
 
   async function saveEdit() {
-    await fetch("http://localhost:3000/moodentry/update", {
-      method: "POST",
+    await fetch(`http://localhost:3000/moodentry/update/${editingEntryId}`, {
+      method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        id: editingEntryId,
         date: editDate,
         moodLevel: Number(editMoodLevel),
         note: editNote,
+        habitList: editSelectedHabits,
       }),
     });
 
@@ -107,10 +153,8 @@ function MoodEntriesPage() {
   }
 
   async function deleteMoodEntry(id) {
-    await fetch("http://localhost:3000/moodentry/delete", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id }),
+    await fetch(`http://localhost:3000/moodentry/delete/${id}`, {
+      method: "DELETE",
     });
 
     await loadMoodEntries();
@@ -168,7 +212,7 @@ function MoodEntriesPage() {
                 </div>
 
                 <p>Note: {entry.note || "No note"}</p>
-                <p>Assigned habits: {entry.habitList.length}</p>
+                <p>Completed habits: {entry.habitList?.length || 0}</p>
 
                 <div className="habit-action-bar">
                   <button
@@ -230,6 +274,26 @@ function MoodEntriesPage() {
               />
             </div>
 
+            <h4>Completed Habits</h4>
+
+            <div className="checkbox-list">
+              {activeHabitList.length === 0 ? (
+                <p>No active habits available.</p>
+              ) : (
+                activeHabitList.map((habit) => (
+                  <label key={habit.id} className="checkbox-row">
+                    <input
+                      type="checkbox"
+                      checked={selectedHabits.includes(habit.id)}
+                      onChange={() => toggleHabit(habit.id)}
+                    />
+
+                    {habit.name}
+                  </label>
+                ))
+              )}
+            </div>
+
             <div className="popup-actions">
               <button
                 onClick={async () => {
@@ -284,6 +348,26 @@ function MoodEntriesPage() {
                 value={editNote}
                 onChange={(event) => setEditNote(event.target.value)}
               />
+            </div>
+
+            <h4>Completed Habits</h4>
+
+            <div className="checkbox-list">
+              {activeHabitList.length === 0 ? (
+                <p>No active habits available.</p>
+              ) : (
+                activeHabitList.map((habit) => (
+                  <label key={habit.id} className="checkbox-row">
+                    <input
+                      type="checkbox"
+                      checked={editSelectedHabits.includes(habit.id)}
+                      onChange={() => toggleEditHabit(habit.id)}
+                    />
+
+                    {habit.name}
+                  </label>
+                ))
+              )}
             </div>
 
             <div className="popup-actions">

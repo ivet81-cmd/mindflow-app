@@ -8,30 +8,25 @@ const filePath = path.join(
 );
 
 module.exports = async function createMoodEntry(dtoIn) {
-  const { date, moodLevel, note } = dtoIn;
+  const { date, moodLevel, note, habitList } = dtoIn;
 
-  // Date validation
   if (!date || typeof date !== "string" || !date.trim()) {
     throw new Error("Date is required and must be a non-empty string.");
   }
 
   const trimmedDate = date.trim();
-
-  // Date format validation: YYYY-MM-DD
   const dateRegex = /^\d{4}-\d{2}-\d{2}$/;
 
   if (!dateRegex.test(trimmedDate)) {
     throw new Error("Date must be in format YYYY-MM-DD.");
   }
 
-  // Future date validation
   const today = new Date().toISOString().slice(0, 10);
 
   if (trimmedDate > today) {
     throw new Error("You cannot log a mood for a future date.");
   }
 
-  // Mood level validation
   if (moodLevel === undefined || moodLevel === null) {
     throw new Error("Mood level is required.");
   }
@@ -44,15 +39,17 @@ module.exports = async function createMoodEntry(dtoIn) {
     throw new Error("Mood level must be an integer between 1 and 5.");
   }
 
-  // Note validation
   if (note !== undefined && typeof note !== "string") {
     throw new Error("Note must be a string.");
+  }
+
+  if (habitList !== undefined && !Array.isArray(habitList)) {
+    throw new Error("Habit list must be an array.");
   }
 
   const fileData = await fs.readFile(filePath, "utf8");
   const moodEntryList = JSON.parse(fileData);
 
-  // Only one mood entry per day
   const existingEntry = moodEntryList.find(
     (entry) => entry.date === trimmedDate
   );
@@ -66,8 +63,8 @@ module.exports = async function createMoodEntry(dtoIn) {
     date: trimmedDate,
     moodLevel,
     note: note ? note.trim() : "",
-    habitList: [],
-    createdAt: new Date().toISOString()
+    habitList: habitList || [],
+    createdAt: new Date().toISOString(),
   };
 
   moodEntryList.push(newMoodEntry);

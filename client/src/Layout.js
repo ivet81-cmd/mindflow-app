@@ -16,7 +16,6 @@ function Layout() {
           <NavLink to="/">Overview</NavLink>
           <NavLink to="/habits">Habits</NavLink>
           <NavLink to="/moodEntries">Mood Entries</NavLink>
-          <NavLink to="/assignHabits">Assign Habits</NavLink>
         </nav>
       </header>
 

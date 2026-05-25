@@ -774,3 +774,53 @@ textarea {
   margin-top: 16px !important;
   z-index: 50 !important;
 }
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button:disabled:hover {
+  background: #ffc394;
+  transform: none;
+}
+
+.modal-content {
+  background: #f7f4ef;
+  border-radius: 24px;
+  padding: 32px;
+  width: 90%;
+  max-width: 720px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.modal-card {
+  background: #f7f4ef;
+  border-radius: 24px;
+
+  width: 90%;
+  max-width: 760px;
+
+  padding: 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+
+  position: relative;
+}
